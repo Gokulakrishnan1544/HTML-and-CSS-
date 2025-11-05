@@ -1,0 +1,120 @@
+*{
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+body{
+  padding: 50px;
+  margin: 50px;
+}
+.header{
+  background-color: orange;
+  height: 20px;
+  /* margin-bottom: 20px; */
+}
+.container{
+  background-color: gray;
+  padding: 30px;
+}
+.img{
+  display: flex;
+  padding: 10px;
+}
+.left{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.invoice-info{
+  text-align: right;
+  text-align: center;
+}
+.field{
+  margin-bottom: 15px;
+  text-align: right;
+}
+.invoice-info h2{
+  text-align: right;
+  
+}
+.payment-terms{
+  text-align: right;
+  margin:20px;
+}
+.bills{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+.columu{
+  width: 45%;
+  
+}
+.bill{
+  width: 45%;
+}
+.columu h2{
+  border-bottom: 1px solid black;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+}
+.bill h2{
+  border-bottom: 1px solid black;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+}
+.item-table {
+    align-items: center;
+  width: 100%;
+  border-collapse: collapse;
+  margin: 30px 0;
+}
+
+.item-table th {
+  background-color:orange;
+  color: white;
+  text-align: left;
+  padding: 10px;
+}
+
+.item-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.item-table tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.totals-table {
+  width: 300px;
+  float: right;
+  margin-top: 20px;
+  border-collapse: collapse;
+  display: inline;
+}
+
+.totals-table td {
+  padding: 8px;
+  border-bottom: 2px solid #ddd;
+  text-align: right;
+  margin: 100px;
+
+}
+
+.totals-table td:first-child {
+  text-align: left;
+  color: #123456;
+}
+
+.balance-row {
+  /* background-color: #e3f1dc; */
+  font-weight: bold;
+  align-items: end;
+}
+.footer{
+  background-color: orange;
+  
+}
+
+

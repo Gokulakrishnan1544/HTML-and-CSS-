@@ -1,0 +1,81 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon</title>
+    <link rel="stylesheet" href="amazon.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <div class="titlebar">
+        <ul class="header">
+            <h2>amazon.in</h2>
+            <!-- <li><img src="amazon.jpg" alt="" width="100px" height="100px"></li> -->
+            <li><a href="Delivering to chennai 600095">Delvering to chennai 600095  <br><strong>Update location</strong></a></li>
+            <select name="" id="">
+                <option value="">All</option>
+            </select>
+             <input type="text" name="" id="" placeholder="search" class="search">
+             <button type="submit"><i class="fa fa-search"></i></button>
+
+        <select name="" id=""><option value="EN">EN</option></select>
+        <li><a href="Hello,sign in">Hello,Sign in <br><strong>Account & Lists</strong></li>
+        <li><a href="Returns & Orders">Returns & Orders</a></li>
+        <li><a href="Cart">Cart 🛒</a></li>
+        </ul>
+
+    
+        <ul class="header" style="background-color:rgb(26, 47, 75);">
+            <li><a href="ALL">ALL</a></li>
+            <li><a href="fresh">Fresh</a></li>
+            <li><a href="MX Player">MX Player</a></li>
+            <li><a href="sell">sell</a></li>
+            <li><a href="bestsellers">Best sellers</a></li>
+            <li><a href="Today Deals">Today Deals</a></li>
+            <li><a href="Prime">Prime</a></li>
+            <li><a href="Mobile">Mobile</a></li>
+            <li><a href="Customer services">Customer services</a></li>
+            <li><a href="Fashion">Fashion</a></li>
+            <li><a href="New releases">New releases</a></li>
+            <li><a href="Amazon pay">Amazon pay</a></li>
+            <li><a href="Electronics">Electronics</a></li>
+            <li><a href="Home & kitchen">Home & kitchen</a></li>
+            
+        </ul>
+    </div>
+     <div class="product-container">
+        <img src="ac.jpg" alt="" class="img" width="500px" height="500px">
+
+        <div class="product">
+            <h2>Daikin 1.5 Ton 3 Star Inverter Split AC (Copper, PM 2.5 Filter, Triple Display, Dew Clean Technology, Coanda Airflow, 2024 Model, MTKL50U, White)</h2>
+        <div class="price">
+            <span >37,490</span>
+            <span>58,400</span>
+            <span>-36%</span>
+        </div>
+
+        <form name="registration" id="registration">
+  <input type="text" name="user" id="username" onblur="userid_validation()">
+</form>
+
+<script>
+    function userid_validation() {
+    let uid = document.registration.user;
+    let uid_length = uid.value.trim().length;
+
+    if (uid_length === 0) {
+        alert("User ID should not be empty");
+        return false;
+    } else if (uid_length < 4 || uid_length > 12) {
+        alert("User ID length must be between 4 and 12");
+        return false;
+    } else {
+        console.log("User ID is valid");
+        return true;
+    }
+}
+
+</script>
+    
+</body>
+</html>

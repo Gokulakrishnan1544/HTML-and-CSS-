@@ -1,0 +1,246 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+li a{
+    text-decoration: none;
+    padding: 20px;
+    color: white;
+}
+ul{
+    list-style-type:none;
+}
+.nav{
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px;
+    margin: 20px;
+    
+}
+li a:hover{
+    background-color: lightskyblue;
+}
+.search{
+    border-radius: 10px;
+    width: 100px;
+    right: 15px;
+}
+body{
+    background-color: black;
+}
+.info{
+    padding: 40px;
+    margin: 40px;
+    letter-spacing: 2;
+    color: white;
+}
+.h2{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-left: 15px;
+    padding: 30px;
+    font-size: xx-large;
+}
+.subheading{
+    
+    padding-left: 15px;
+    padding: 30px;
+}
+.button{
+    border-radius: 20px;
+    width: 100px;
+    padding: 3px;
+    font-weight: bold;
+    margin: 15px;
+}
+.description{
+    color: white;
+    font-size: large;
+    padding: 30px;
+    max-width: 300px;
+    margin: 30px;
+    
+    
+    
+}
+.img{
+    position: absolute;
+    margin-top: 20px; 
+    bottom: 80px;
+    width: 400px;
+    right: 60px;
+    
+}
+.img2{
+    position: absolute;
+    bottom: 10px;
+    right:35%;
+    width: 200px;
+
+}
+.img:hover{
+    transform:  scale(1.1) rotate(5deg);
+    transition: 1s;
+}
+.img2:hover{
+    transform: rotate(360deg);
+    transition: 3s;
+}
+
+.page2{
+    background-color: white;
+
+}
+.top{
+    color: black;
+    font-size: large;
+    text-align: center;
+    padding-top: 20px;
+}
+.top p{
+    padding: 20px;
+}
+.food-items{
+    display: flex;
+    justify-content:space-evenly ;
+}
+.food{
+    text-align: center;
+    width: 20%;
+} 
+
+.food img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+.food img:hover {
+  background: linear-gradient(to right, #4facfe, #00f2fe );
+  transition: background 0.5s ease;
+}
+
+.food p{
+    font-size: large;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.show-more{
+    display: flex;
+    justify-content: center;
+    border-radius: 30px;
+    width: 150px;
+    margin-left: 40%;
+    background-color: black;
+    color: white;
+    padding: 10px;
+    
+    
+}
+
+.page3{
+    background-color: black;
+    color: white;
+    
+}
+ .butter{ 
+    margin: 20px;
+    width: 350px;
+    
+} 
+.butter:hover{
+    transform: skew(200deg);
+    transition: 3s;
+}
+.butter:hover{
+    background: linear-gradient(to left , red , yellow);
+}
+.info3{
+    display: flex;
+    justify-content: space-around;
+}
+.details{
+    margin: 50px;
+    max-width: 250px;
+    font-size: larger;
+}
+.details p{
+    font-size: large;
+    padding-top: 20px;
+}
+.button{
+    border-radius: 30px;
+    margin: 20px;
+    
+}
+.spaghetti{
+    position: absolute;
+    right: 60px;
+    margin:30px;
+}
+.spaghetti:hover{
+    transform: rotate(360deg);
+    transition: 3s;
+}
+.details2{
+    margin: 70px;
+    max-width: 300px;
+    font-size: larger;
+    padding: 50px;
+}
+.details2 p{
+    font-size: large;
+    padding-top: 20px;
+}
+.page4{
+    background-color: white;
+    color: black;
+    display: flex;
+    justify-content: space-around;
+    line-height: 1.5;
+    
+    
+}
+.page4 h2{
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+.copyright{
+    color: white;
+    text-align: center;
+    margin: 30px;
+}
+@media screen and (max-width:800px){
+    .img {
+        width: 200px;
+    }
+    .img2{
+        width: 100px;
+    }
+    .images{
+        width: 150px;
+    }
+    .spaghetti, .butter{
+        width: 200px;
+    }
+
+}
+@media screen and (max-width:576px){
+    ul{
+        width: 450px;
+    }
+    .details2 h2 p{
+         padding-right:100px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+  

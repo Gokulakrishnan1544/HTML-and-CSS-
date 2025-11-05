@@ -1,0 +1,52 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    
+
+}
+.titlebar h2{
+    color: white;  
+    font-weight: bold;
+}
+ul{
+    list-style-type: none;
+    padding: 10px;
+   
+}
+li a{
+    text-decoration: none;
+    color: white;
+    padding: 9px;
+}
+strong{
+    padding: 15px;
+}
+.search{
+    display: flex;
+    flex-grow: 1;  
+}
+option{
+    padding: 15px;
+}
+.product-container{
+    /* margin-top: 50%; */
+    margin-right: 30px;
+    display: flex;
+    justify-content: space-around;
+}
+/* .img{
+    position: fixed;
+} */
+
+
+
+
+
+

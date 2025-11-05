@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Invoice</title>
+    </head>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px ;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: whitesmoke;
+            font-family: arial, sans-serif;
+        }
+        .invoice-container{
+            width: 80%;
+            padding: 20px;
+            margin: 20px auto;
+            border: 2px solid;
+
+        }
+        .header-bar{
+            background-color: orange;
+            height: 15px;
+            margin-bottom: 10px;
+        }
+
+        .company-info{
+            background-color: grey;
+            width: 80px;
+            margin-bottom: 10px;
+            /* display: flex;
+            justify-content: space-between;
+            align-items: flex-start; */
+        }
+
+        .logo{
+            width: 20px;
+
+        }
+
+        .company-details{
+            font-size: 16px;
+        }
+
+        .invoice-details{
+            font-size: 16px;
+            text-align: right;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            width: 80px;
+            
+            
+        }
+
+        .address{
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+        .bill-to, .ship-to{
+            width: 60%;
+
+        }
+        .invoice-table{
+            width: 100px;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        .invoice-table th, .invoice-table td{
+            border: 1px solid black;
+            padding: 12px;
+            text-align: left;
+        }
+
+        
+
+    </style>
+    
+    <body>
+        <div class="invoice-container">
+            <div class="header-bar"></div>
+            <div class="invoice">
+                <div class="company-info">
+                <div class="logo">
+                    <!-- <img src="logo.jpg" alt="company logo"> -->
+                </div>
+                <div class="company-details">
+                    <h3>GK company pvt ltd</h2><br>
+                        Vellalar street Ayanambakkam chennai 95 <br>
+                        7358211160 <br>
+                </div>
+                <div class="invoice-details">
+                    <h4>Invoice</h4>
+                    <p>Date:      ____________________<br>
+                       Invoice no:____________________ <br> 
+                       payments terms(due on receipt,duw in x days)
+                    </p>
+                </div>
+            </div>
+
+            <div class="address">
+                <div class="bill-to">
+                    <h3>Bill To</h3>
+                    Gokul<br>
+                    GG Company Limited <br>
+                    T.Nagar chennai 107 <br>
+                    gokul15@gmail.com
+
+                </div>
+                <div class="ship-to">
+                    <h3>Ship To</h3>
+                    gokul <br>
+                    GG company Limited <br>
+                    T.nagar, chennai 107 <br>
+                    7358211160 <br>
+
+                </div>
+            </div>
+            <table class="table">
+                <tr>
+                    <th>Description</th>
+                    <th>Qty</th>
+                    <th>Unit price</th>
+                    <th>Total</th>
+                </tr>
+                <tr><td colspan="4">0.00</td></tr>
+                <tr><td colspan="4">0.00</td></tr>
+                <tr><td colspan="4">0.00</td></tr>
+                <tr><td colspan="4">0.00</td></tr>
+                <tr><td colspan="4">0.00</td></tr>
+            </table>
+
+            <div class="Footer">
+                <p>Remarks/payments Instructions</p>
+
+                <div class="totals">
+                    <table>
+                        <tr><td>Subtotal</td><td>0.00</td></tr>
+                        <tr><td>Subtotal</td><td>0.00</td></tr>
+                        <tr><td>Subtotal</td><td>0.00</td></tr>
+                        <tr><td>Subtotal</td><td>0.00</td></tr>
+                        <tr><td>Subtotal</td><td>0.00</td></tr>
+                        <tr><td>Subtotal</td><td>0.00</td></tr>
+                        <tr><td><h3>Balance Due</h3></td><td><h3>$-</h3></td></tr>
+                    </table>
+
+                    <div class="footer-bar"></div>
+
+                </div>
+            </div>
+            </div>
+        </div>
+    </body>
+      

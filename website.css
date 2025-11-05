@@ -1,0 +1,64 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+nav{
+    background-color: black;
+    color: white;
+    padding:20px;
+    
+    
+   
+}
+li, h1,ul{
+    display: inline;
+    padding: 10px;
+}
+ul{
+    margin-left: 60%;
+    /* padding: 20px; */
+    
+}
+li{
+    color: gray;
+    cursor: pointer;
+    
+}
+li:hover{
+    color:white;
+}
+input{
+    width: 60%;
+    padding: 15px;
+    
+    
+}
+.searchbar{
+    text-align: center;
+    margin-top: 40px;
+}
+.box{
+    border: 2px solid black;
+    display: inline-block;
+    width: 200px;
+}
+.products{
+    text-align: center;
+    margin-top: 30px;
+}
+.box:hover{
+    background-color: black;
+    color: white;
+}
+.about{
+  text-align: center;
+  margin-top: 20px;
+  padding: 20px;
+}
+.contact{
+    text-align: center;
+    background-color: black;
+    color: white;
+    padding: 40px;
+    
+}
